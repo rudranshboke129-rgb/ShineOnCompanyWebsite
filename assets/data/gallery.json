@@ -1,0 +1,42 @@
+[
+  {
+    "type": "Brochure",
+    "title": "ShineOn Company Cover",
+    "image": "assets/images/brochure/cover.webp"
+  },
+  {
+    "type": "Catalog",
+    "title": "Refills and Accessories",
+    "image": "assets/images/brochure/catalog-refills.webp"
+  },
+  {
+    "type": "Catalog",
+    "title": "Other Products",
+    "image": "assets/images/brochure/catalog-other-products.webp"
+  },
+  {
+    "type": "Catalog",
+    "title": "Cleaning and Hygiene Combos",
+    "image": "assets/images/brochure/catalog-combos.webp"
+  },
+  {
+    "type": "Products",
+    "title": "White Perfumed Phenyl",
+    "image": "assets/images/brochure/white-perfumed-phenyl.webp"
+  },
+  {
+    "type": "Products",
+    "title": "Toilet Cleaner",
+    "image": "assets/images/brochure/toilet-cleaner.webp"
+  },
+  {
+    "type": "Products",
+    "title": "Disinfectant Floor Cleaner",
+    "image": "assets/images/brochure/floor-cleaner.webp"
+  },
+  {
+    "type": "Products",
+    "title": "Bathroom Cleaner",
+    "image": "assets/images/brochure/bathroom-cleaner.webp"
+  }
+]

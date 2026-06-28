@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "slug": "floor-care",
+    "name": "Floor Care",
+    "icon": "fa-broom",
+    "description": "Daily and deep-cleaning solutions for shiny, fresh floors."
+  },
+  {
+    "id": 2,
+    "slug": "bathroom-toilet",
+    "name": "Bathroom & Toilet",
+    "icon": "fa-toilet",
+    "description": "Quick-action cleaners and tools for hygienic washrooms."
+  },
+  {
+    "id": 3,
+    "slug": "hygiene-personal-care",
+    "name": "Hygiene & Personal Care",
+    "icon": "fa-hands-bubbles",
+    "description": "Everyday hygiene products for homes, offices and institutions."
+  },
+  {
+    "id": 4,
+    "slug": "kitchen-laundry",
+    "name": "Kitchen & Laundry",
+    "icon": "fa-kitchen-set",
+    "description": "Powerful dishwashing and fabric-cleaning essentials."
+  },
+  {
+    "id": 5,
+    "slug": "tools-accessories",
+    "name": "Tools & Accessories",
+    "icon": "fa-toolbox",
+    "description": "Mops, brushes, wipers, bottles and cleaning accessories."
+  },
+  {
+    "id": 6,
+    "slug": "waste-management",
+    "name": "Waste Management",
+    "icon": "fa-trash-can",
+    "description": "Garbage bags and rolls in practical sizes and variants."
+  },
+  {
+    "id": 7,
+    "slug": "chemicals-polish",
+    "name": "Chemicals & Polish",
+    "icon": "fa-flask",
+    "description": "Special-purpose powders, compounds and maintenance chemicals."
+  },
+  {
+    "id": 8,
+    "slug": "refills-cloths",
+    "name": "Refills & Cloths",
+    "icon": "fa-recycle",
+    "description": "Replacement mop refills and reusable cleaning cloths."
+  },
+  {
+    "id": 9,
+    "slug": "combo-packs",
+    "name": "Combo Packs",
+    "icon": "fa-boxes-stacked",
+    "description": "Value packs designed for complete cleaning and hygiene needs."
+  }
+]

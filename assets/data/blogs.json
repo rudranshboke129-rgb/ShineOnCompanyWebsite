@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "slug": "daily-cleaning-checklist",
+    "title": "A Practical Daily Cleaning Checklist for Workplaces",
+    "category": "Cleaning Tips",
+    "date": "2026-06-10",
+    "image": "assets/images/products/disinfectant-floor-cleaner.webp",
+    "excerpt": "Build a simple routine for entrances, floors, washrooms and high-touch surfaces.",
+    "content": "A reliable cleaning routine begins with a clear sequence. Start with waste collection, then dust high surfaces, clean touchpoints, mop floors and finish with washroom inspection. Use separate tools for separate zones and keep every chemical clearly labelled."
+  },
+  {
+    "id": 2,
+    "slug": "choose-right-mop",
+    "title": "How to Choose the Right Mop and Refill",
+    "category": "Product Guide",
+    "date": "2026-05-22",
+    "image": "assets/images/products/full-size-wet-mop.webp",
+    "excerpt": "Dry mops, wet mops and replacement refills serve different cleaning jobs.",
+    "content": "Dry mops are useful for collecting loose dust before wet cleaning. Wet mops are used with compatible solutions to remove soil. Select a head size that matches the area, inspect handles regularly and wash reusable refills after each shift."
+  },
+  {
+    "id": 3,
+    "slug": "safe-chemical-storage",
+    "title": "Seven Rules for Safer Cleaning Chemical Storage",
+    "category": "Safety",
+    "date": "2026-04-18",
+    "image": "assets/images/products/caustic-soda.webp",
+    "excerpt": "Simple storage controls help reduce spills, mixing errors and accidental exposure.",
+    "content": "Keep products in their original labelled containers, separate incompatible chemicals, provide ventilation, restrict access, maintain safety data sheets, use spill trays and train staff on emergency procedures."
+  }
+]

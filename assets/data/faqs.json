@@ -1,0 +1,42 @@
+[
+  {
+    "category": "Orders",
+    "question": "How can I place an order?",
+    "answer": "Use the Order button on any product, add items to your cart and complete checkout. You can also call or WhatsApp 9244610069 for assisted ordering."
+  },
+  {
+    "category": "Products",
+    "question": "Which pack sizes are available?",
+    "answer": "The brochure lists several 2 L and 5 L liquid packs, along with product-specific standard and bulk sizes. Check the product page or contact the team for current availability."
+  },
+  {
+    "category": "Delivery",
+    "question": "Where do you deliver?",
+    "answer": "Delivery areas and charges depend on the order quantity and destination. Enter your address at checkout or contact the team for a quotation."
+  },
+  {
+    "category": "Bulk Orders",
+    "question": "Do you supply offices, hotels and institutions?",
+    "answer": "Yes. The catalog includes bulk packs, refill products, cleaning tools and combo options suitable for commercial requirements."
+  },
+  {
+    "category": "Safety",
+    "question": "Can cleaning chemicals be mixed?",
+    "answer": "No. Never mix cleaning chemicals unless the product manufacturer has provided written instructions. Follow every label and safety data sheet."
+  },
+  {
+    "category": "Dealer",
+    "question": "How do I become a dealer or distributor?",
+    "answer": "Complete the Dealer Inquiry or Become a Distributor form. The company team can review your location, business profile and expected monthly requirement."
+  },
+  {
+    "category": "Returns",
+    "question": "What is the return policy?",
+    "answer": "Eligible unopened products may be considered for return subject to verification. Review the Return Policy page and contact support promptly after delivery."
+  },
+  {
+    "category": "Support",
+    "question": "How can I raise a complaint?",
+    "answer": "Open the Customer Support page, submit your order number and issue details, and save the generated ticket reference."
+  }
+]

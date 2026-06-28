@@ -1,0 +1,1217 @@
+[
+  {
+    "id": 1,
+    "slug": "white-perfumed-phenyl",
+    "name": "White Perfumed Phenyl",
+    "category": "Floor Care",
+    "price": 120,
+    "image": "assets/images/products/white-perfumed-phenyl.webp",
+    "gallery": [
+      "assets/images/products/white-perfumed-phenyl.webp"
+    ],
+    "short_description": "Strong perfumed phenyl formulated to leave floors clean with a fresh fragrance.",
+    "description": "Strong perfumed phenyl formulated to leave floors clean with a fresh fragrance. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Strong cleaning action",
+      "Perfumed freshness",
+      "Suitable for routine floor care"
+    ],
+    "benefits": [
+      "Helps maintain fresh-smelling spaces",
+      "Supports regular hygiene routines",
+      "Easy for commercial and household use"
+    ],
+    "usage": [
+      "Dilute as directed on the pack or use according to the cleaning requirement.",
+      "Apply with a mop on compatible floor surfaces.",
+      "Keep out of reach of children."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-FC-001",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Floor Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 19,
+    "stock": 100,
+    "featured": true,
+    "badge": "Brochure Featured",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 2,
+    "slug": "toilet-cleaner",
+    "name": "Toilet Cleaner",
+    "category": "Bathroom & Toilet",
+    "price": 180,
+    "image": "assets/images/products/toilet-cleaner.webp",
+    "gallery": [
+      "assets/images/products/toilet-cleaner.webp"
+    ],
+    "short_description": "Quick-action toilet cleaner designed to remove tough stains and fight unpleasant odours.",
+    "description": "Quick-action toilet cleaner designed to remove tough stains and fight unpleasant odours. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Removes tough stains",
+      "Cleans and freshens",
+      "Helps fight odours"
+    ],
+    "benefits": [
+      "Improves washroom hygiene",
+      "Targets bowl stains",
+      "Leaves a fresher toilet area"
+    ],
+    "usage": [
+      "Apply under the toilet rim and on stained areas.",
+      "Allow contact time, brush thoroughly and flush.",
+      "Do not mix with other chemicals."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-BT-002",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Bathroom & Toilet",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 20,
+    "stock": 100,
+    "featured": true,
+    "badge": "5X Max Cleaning",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 3,
+    "slug": "disinfectant-floor-cleaner",
+    "name": "Disinfectant Floor Cleaner",
+    "category": "Floor Care",
+    "price": 230,
+    "image": "assets/images/products/disinfectant-floor-cleaner.webp",
+    "gallery": [
+      "assets/images/products/disinfectant-floor-cleaner.webp"
+    ],
+    "short_description": "Floor cleaner for shiny-looking surfaces, fresh fragrance and everyday dirt removal.",
+    "description": "Floor cleaner for shiny-looking surfaces, fresh fragrance and everyday dirt removal. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Shiny clean finish",
+      "Fresh fragrance",
+      "Dirt-dissolving action"
+    ],
+    "benefits": [
+      "Supports cleaner floors",
+      "Suitable for routine mopping",
+      "Freshens indoor spaces"
+    ],
+    "usage": [
+      "Add the recommended quantity to a bucket of water.",
+      "Mop the floor evenly and allow it to air-dry.",
+      "Test on a small area before first use."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-FC-003",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Floor Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 21,
+    "stock": 100,
+    "featured": true,
+    "badge": "Popular",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 4,
+    "slug": "bathroom-cleaner",
+    "name": "Bathroom Cleaner",
+    "category": "Bathroom & Toilet",
+    "price": 200,
+    "image": "assets/images/products/bathroom-cleaner.webp",
+    "gallery": [
+      "assets/images/products/bathroom-cleaner.webp"
+    ],
+    "short_description": "Easy-to-use bathroom cleaner with quick action for tiles, basins and compatible surfaces.",
+    "description": "Easy-to-use bathroom cleaner with quick action for tiles, basins and compatible surfaces. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Easy to use",
+      "Quick action",
+      "Better cleaning performance"
+    ],
+    "benefits": [
+      "Helps loosen bathroom grime",
+      "Suitable for routine maintenance",
+      "Works with cloth or brush application"
+    ],
+    "usage": [
+      "Apply on the target surface.",
+      "Leave briefly, scrub or wipe, then rinse thoroughly.",
+      "Avoid use on sensitive stone without testing."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-BT-004",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Bathroom & Toilet",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 22,
+    "stock": 100,
+    "featured": true,
+    "badge": "Quick Action",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 5,
+    "slug": "glass-cleaner",
+    "name": "Glass Cleaner",
+    "category": "Hygiene & Personal Care",
+    "price": 270,
+    "image": "assets/images/products/glass-cleaner.webp",
+    "gallery": [
+      "assets/images/products/glass-cleaner.webp"
+    ],
+    "short_description": "Surface cleaner for glass, mirrors and other compatible smooth surfaces.",
+    "description": "Surface cleaner for glass, mirrors and other compatible smooth surfaces. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Fast wipe-off",
+      "Convenient spray application",
+      "Suitable for mirrors and glass"
+    ],
+    "benefits": [
+      "Helps reduce visible smudges",
+      "Supports a clear finish",
+      "Useful in homes and offices"
+    ],
+    "usage": [
+      "Spray lightly on the surface or cloth.",
+      "Wipe with a clean microfiber cloth.",
+      "Do not spray near electrical connections."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-HY-005",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Hygiene & Personal Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 23,
+    "stock": 100,
+    "featured": true,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 6,
+    "slug": "room-freshener",
+    "name": "Room Freshener",
+    "category": "Hygiene & Personal Care",
+    "price": 600,
+    "image": "assets/images/products/room-freshener.webp",
+    "gallery": [
+      "assets/images/products/room-freshener.webp"
+    ],
+    "short_description": "Room freshening solution for commercial and household indoor spaces.",
+    "description": "Room freshening solution for commercial and household indoor spaces. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Fresh fragrance",
+      "Bulk pack option",
+      "Easy to dispense"
+    ],
+    "benefits": [
+      "Helps refresh indoor areas",
+      "Suitable for routine housekeeping",
+      "Useful across multiple room types"
+    ],
+    "usage": [
+      "Use with a compatible spray bottle.",
+      "Spray away from the face and food.",
+      "Ventilate the room as needed."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-HY-006",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Hygiene & Personal Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 24,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 7,
+    "slug": "body-wash",
+    "name": "Body Wash",
+    "category": "Hygiene & Personal Care",
+    "price": 550,
+    "image": "assets/images/products/body-wash.webp",
+    "gallery": [
+      "assets/images/products/body-wash.webp"
+    ],
+    "short_description": "Bulk-format body wash for hospitality, institutions and refill applications.",
+    "description": "Bulk-format body wash for hospitality, institutions and refill applications. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Convenient bulk size",
+      "Easy refill format",
+      "Everyday cleansing use"
+    ],
+    "benefits": [
+      "Supports dispenser refilling",
+      "Suitable for hospitality use",
+      "Economical bulk packaging"
+    ],
+    "usage": [
+      "Dispense a small amount on wet skin.",
+      "Lather and rinse thoroughly.",
+      "External use only."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-HY-007",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Hygiene & Personal Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 25,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 8,
+    "slug": "hand-wash",
+    "name": "Hand Wash",
+    "category": "Hygiene & Personal Care",
+    "price": 250,
+    "image": "assets/images/products/hand-wash.webp",
+    "gallery": [
+      "assets/images/products/hand-wash.webp"
+    ],
+    "short_description": "Liquid hand wash supplied in practical refill sizes for routine hand hygiene.",
+    "description": "Liquid hand wash supplied in practical refill sizes for routine hand hygiene. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Refill-friendly",
+      "Liquid format",
+      "Suitable for frequent use"
+    ],
+    "benefits": [
+      "Supports handwashing routines",
+      "Works with standard dispensers",
+      "Convenient for high-use locations"
+    ],
+    "usage": [
+      "Dispense onto wet hands.",
+      "Rub thoroughly, including between fingers, then rinse.",
+      "Store in a cool place."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-HY-008",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Hygiene & Personal Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 26,
+    "stock": 100,
+    "featured": true,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 9,
+    "slug": "hair-shampoo",
+    "name": "Hair Shampoo",
+    "category": "Hygiene & Personal Care",
+    "price": 550,
+    "image": "assets/images/products/hair-shampoo.webp",
+    "gallery": [
+      "assets/images/products/hair-shampoo.webp"
+    ],
+    "short_description": "Bulk shampoo for hospitality, institutional and refill requirements.",
+    "description": "Bulk shampoo for hospitality, institutional and refill requirements. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Bulk packaging",
+      "Convenient refill use",
+      "Liquid cleansing formula"
+    ],
+    "benefits": [
+      "Useful for hospitality supplies",
+      "Reduces frequent small-pack replacement",
+      "Easy dispensing"
+    ],
+    "usage": [
+      "Apply a suitable amount to wet hair.",
+      "Massage gently and rinse thoroughly.",
+      "Avoid contact with eyes."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-HY-009",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Hygiene & Personal Care",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 27,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 10,
+    "slug": "dish-wash",
+    "name": "Dish Wash",
+    "category": "Kitchen & Laundry",
+    "price": 250,
+    "image": "assets/images/products/dish-wash.webp",
+    "gallery": [
+      "assets/images/products/dish-wash.webp"
+    ],
+    "short_description": "Liquid dish wash for utensils and routine kitchen cleaning.",
+    "description": "Liquid dish wash for utensils and routine kitchen cleaning. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Grease-focused cleaning",
+      "Liquid format",
+      "Suitable for everyday utensils"
+    ],
+    "benefits": [
+      "Helps clean oily residue",
+      "Easy to dilute or dispense",
+      "Useful for household and commercial kitchens"
+    ],
+    "usage": [
+      "Apply a small quantity to a wet scrubber.",
+      "Clean utensils and rinse thoroughly with potable water.",
+      "Keep away from children."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-KL-010",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Kitchen & Laundry",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 28,
+    "stock": 100,
+    "featured": true,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 11,
+    "slug": "liquid-detergent",
+    "name": "Liquid Detergent",
+    "category": "Kitchen & Laundry",
+    "price": 280,
+    "image": "assets/images/products/liquid-detergent.webp",
+    "gallery": [
+      "assets/images/products/liquid-detergent.webp"
+    ],
+    "short_description": "Liquid detergent for routine fabric washing and laundry operations.",
+    "description": "Liquid detergent for routine fabric washing and laundry operations. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Liquid formula",
+      "Bulk refill option",
+      "Suitable for regular laundry"
+    ],
+    "benefits": [
+      "Easy measurement",
+      "Mixes quickly with water",
+      "Convenient for repeated use"
+    ],
+    "usage": [
+      "Use the quantity recommended for the load size.",
+      "Follow garment care labels.",
+      "Rinse fabrics thoroughly."
+    ],
+    "sizes": [
+      "2 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-KL-011",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Kitchen & Laundry",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 29,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 12,
+    "slug": "phenyl-compound",
+    "name": "Phenyl Compound",
+    "category": "Chemicals & Polish",
+    "price": 350,
+    "image": "assets/images/products/phenyl-compound.webp",
+    "gallery": [
+      "assets/images/products/phenyl-compound.webp"
+    ],
+    "short_description": "Concentrated phenyl compound intended for trained dilution and cleaning preparation.",
+    "description": "Concentrated phenyl compound intended for trained dilution and cleaning preparation. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Concentrated format",
+      "Bulk cleaning input",
+      "Professional-use product"
+    ],
+    "benefits": [
+      "Supports economical dilution",
+      "Suitable for housekeeping supply operations",
+      "Compact concentrate format"
+    ],
+    "usage": [
+      "Dilute only according to supplied technical guidance.",
+      "Wear suitable protective equipment.",
+      "Do not mix with incompatible chemicals."
+    ],
+    "sizes": [
+      "1 L",
+      "5 L"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CP-012",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Chemicals & Polish",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 30,
+    "stock": 100,
+    "featured": false,
+    "badge": "Professional Use",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 13,
+    "slug": "full-size-dry-mop",
+    "name": "Full Size Dry Mop",
+    "category": "Tools & Accessories",
+    "price": 580,
+    "image": "assets/images/products/full-size-dry-mop.webp",
+    "gallery": [
+      "assets/images/products/full-size-dry-mop.webp"
+    ],
+    "short_description": "Full-size dry mop for dust collection and routine floor maintenance.",
+    "description": "Full-size dry mop for dust collection and routine floor maintenance. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Wide cleaning head",
+      "Reusable design",
+      "Suitable for dry floor care"
+    ],
+    "benefits": [
+      "Covers larger areas efficiently",
+      "Reduces loose dust",
+      "Replaceable refill support"
+    ],
+    "usage": [
+      "Attach a compatible dry refill.",
+      "Move across the floor in overlapping passes.",
+      "Clean or replace the refill after use."
+    ],
+    "sizes": [
+      "Full Size"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-013",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 31,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 14,
+    "slug": "full-size-wet-mop",
+    "name": "Full Size Wet Mop",
+    "category": "Tools & Accessories",
+    "price": 280,
+    "image": "assets/images/products/full-size-wet-mop.webp",
+    "gallery": [
+      "assets/images/products/full-size-wet-mop.webp"
+    ],
+    "short_description": "Full-size wet mop for daily mopping in homes, offices and commercial spaces.",
+    "description": "Full-size wet mop for daily mopping in homes, offices and commercial spaces. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Practical handle",
+      "Wet-cleaning compatible",
+      "Reusable mop system"
+    ],
+    "benefits": [
+      "Supports routine mopping",
+      "Suitable for multiple floor areas",
+      "Easy refill replacement"
+    ],
+    "usage": [
+      "Fit the wet mop refill securely.",
+      "Use with a compatible cleaning solution.",
+      "Rinse and dry after use."
+    ],
+    "sizes": [
+      "Full Size"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-014",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 32,
+    "stock": 100,
+    "featured": true,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 15,
+    "slug": "spray-bottle",
+    "name": "Spray Bottle",
+    "category": "Tools & Accessories",
+    "price": 40,
+    "image": "assets/images/products/spray-bottle.webp",
+    "gallery": [
+      "assets/images/products/spray-bottle.webp"
+    ],
+    "short_description": "Reusable spray bottle for dispensing compatible cleaning liquids.",
+    "description": "Reusable spray bottle for dispensing compatible cleaning liquids. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Trigger spray",
+      "Reusable container",
+      "Portable size"
+    ],
+    "benefits": [
+      "Improves controlled application",
+      "Suitable for multiple cleaning tasks",
+      "Easy to refill"
+    ],
+    "usage": [
+      "Fill only with compatible products.",
+      "Label the bottle clearly.",
+      "Never mix chemicals inside the bottle."
+    ],
+    "sizes": [
+      "Standard"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-015",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 33,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 16,
+    "slug": "microfiber-cloth",
+    "name": "Microfiber Cloth",
+    "category": "Refills & Cloths",
+    "price": null,
+    "image": "assets/images/products/microfiber-cloth.webp",
+    "gallery": [
+      "assets/images/products/microfiber-cloth.webp"
+    ],
+    "short_description": "Reusable microfiber cloth for wiping, dusting and surface finishing.",
+    "description": "Reusable microfiber cloth for wiping, dusting and surface finishing. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Soft microfiber construction",
+      "Reusable",
+      "Multipurpose wiping"
+    ],
+    "benefits": [
+      "Helps capture dust",
+      "Suitable for glass and surfaces",
+      "Can reduce paper-wipe use"
+    ],
+    "usage": [
+      "Use dry for dusting or damp for wiping.",
+      "Wash separately after use.",
+      "Avoid fabric softener where possible."
+    ],
+    "sizes": [
+      "Standard",
+      "Bulk Pack"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-RC-016",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Refills & Cloths",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 34,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 17,
+    "slug": "jumbo-garbage-bags",
+    "name": "Jumbo Garbage Bags",
+    "category": "Waste Management",
+    "price": 110,
+    "image": "assets/images/products/jumbo-garbage-bags.webp",
+    "gallery": [
+      "assets/images/products/jumbo-garbage-bags.webp"
+    ],
+    "short_description": "Jumbo garbage bags offered in black and coloured variants for waste handling.",
+    "description": "Jumbo garbage bags offered in black and coloured variants for waste handling. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Black and coloured options",
+      "Jumbo capacity",
+      "Convenient disposal"
+    ],
+    "benefits": [
+      "Supports waste segregation",
+      "Suitable for commercial use",
+      "Strong utility format"
+    ],
+    "usage": [
+      "Select the correct size for the bin.",
+      "Do not overfill with sharp or hazardous waste.",
+      "Tie securely before disposal."
+    ],
+    "sizes": [
+      "Black ₹110",
+      "Coloured ₹130"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-WM-017",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Waste Management",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 35,
+    "stock": 100,
+    "featured": true,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 18,
+    "slug": "garbage-rolls",
+    "name": "Garbage Rolls",
+    "category": "Waste Management",
+    "price": null,
+    "image": "assets/images/products/garbage-rolls.webp",
+    "gallery": [
+      "assets/images/products/garbage-rolls.webp"
+    ],
+    "short_description": "Garbage bag rolls available in multiple sizes for different bins and applications.",
+    "description": "Garbage bag rolls available in multiple sizes for different bins and applications. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Multiple dimensions",
+      "Roll format",
+      "Easy storage"
+    ],
+    "benefits": [
+      "Choose a size to match the bin",
+      "Quick bag replacement",
+      "Suitable for routine waste collection"
+    ],
+    "usage": [
+      "Tear one bag along the perforation.",
+      "Fit it securely inside the bin.",
+      "Dispose according to local waste rules."
+    ],
+    "sizes": [
+      "17×19",
+      "19×21",
+      "24×32",
+      "29×39",
+      "30×50"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-WM-018",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Waste Management",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 36,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 19,
+    "slug": "steel-polish-powder",
+    "name": "Steel Polish Powder",
+    "category": "Chemicals & Polish",
+    "price": 100,
+    "image": "assets/images/products/steel-polish-powder.webp",
+    "gallery": [
+      "assets/images/products/steel-polish-powder.webp"
+    ],
+    "short_description": "Special-purpose powder for cleaning compatible steel surfaces.",
+    "description": "Special-purpose powder for cleaning compatible steel surfaces. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Powder format",
+      "Targeted surface care",
+      "Professional utility product"
+    ],
+    "benefits": [
+      "Helps maintain steel surfaces",
+      "Economical application",
+      "Useful for housekeeping teams"
+    ],
+    "usage": [
+      "Follow pack directions and test first.",
+      "Use gloves and avoid inhaling dust.",
+      "Rinse or wipe the surface completely."
+    ],
+    "sizes": [
+      "Standard Pack"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CP-019",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Chemicals & Polish",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 37,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 20,
+    "slug": "wooden-polish-powder",
+    "name": "Wooden Polish Powder",
+    "category": "Chemicals & Polish",
+    "price": 100,
+    "image": "assets/images/products/wooden-polish-powder.webp",
+    "gallery": [
+      "assets/images/products/wooden-polish-powder.webp"
+    ],
+    "short_description": "Special-purpose polish powder for compatible wooden surface maintenance.",
+    "description": "Special-purpose polish powder for compatible wooden surface maintenance. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Surface-care powder",
+      "Compact pack",
+      "Targeted application"
+    ],
+    "benefits": [
+      "Supports wooden surface upkeep",
+      "Useful for periodic maintenance",
+      "Easy to store"
+    ],
+    "usage": [
+      "Test on an unseen area first.",
+      "Apply only as directed.",
+      "Keep the product dry and sealed."
+    ],
+    "sizes": [
+      "Standard Pack"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CP-020",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Chemicals & Polish",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 38,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 21,
+    "slug": "caustic-soda",
+    "name": "Caustic Soda",
+    "category": "Chemicals & Polish",
+    "price": 90,
+    "image": "assets/images/products/caustic-soda.webp",
+    "gallery": [
+      "assets/images/products/caustic-soda.webp"
+    ],
+    "short_description": "Industrial chemical supplied for trained professional use only.",
+    "description": "Industrial chemical supplied for trained professional use only. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Industrial-use chemical",
+      "Strong alkaline material",
+      "Controlled application"
+    ],
+    "benefits": [
+      "Useful in authorised industrial processes",
+      "Available through inquiry",
+      "Technical guidance recommended"
+    ],
+    "usage": [
+      "Professional use only.",
+      "Wear full protective equipment.",
+      "Never mix with acids; follow the SDS and local regulations."
+    ],
+    "sizes": [
+      "Standard Pack"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CP-021",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Chemicals & Polish",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Caustic soda (sodium hydroxide). Exact grade and concentration must be confirmed before purchase.",
+    "rating": 4.3,
+    "review_count": 39,
+    "stock": 100,
+    "featured": false,
+    "badge": "Restricted Handling",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 22,
+    "slug": "bathroom-brushes",
+    "name": "Bathroom Brushes",
+    "category": "Tools & Accessories",
+    "price": null,
+    "image": "assets/images/products/bathroom-brushes.webp",
+    "gallery": [
+      "assets/images/products/bathroom-brushes.webp"
+    ],
+    "short_description": "Assorted brushes for washroom, tile, corner and fixture cleaning.",
+    "description": "Assorted brushes for washroom, tile, corner and fixture cleaning. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Multiple brush types",
+      "Manual scrubbing support",
+      "Reusable tools"
+    ],
+    "benefits": [
+      "Reaches different washroom areas",
+      "Supports targeted scrubbing",
+      "Suitable for housekeeping kits"
+    ],
+    "usage": [
+      "Use a dedicated brush for each cleaning zone.",
+      "Rinse and dry after use.",
+      "Store hygienically."
+    ],
+    "sizes": [
+      "Various Types"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-022",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 40,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 23,
+    "slug": "hockey-brush",
+    "name": "Hockey Brush",
+    "category": "Tools & Accessories",
+    "price": null,
+    "image": "assets/images/products/hockey-brush.webp",
+    "gallery": [
+      "assets/images/products/hockey-brush.webp"
+    ],
+    "short_description": "Angled utility brush for floor, corner and hard-surface scrubbing.",
+    "description": "Angled utility brush for floor, corner and hard-surface scrubbing. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Angled shape",
+      "Firm manual grip",
+      "Utility cleaning"
+    ],
+    "benefits": [
+      "Improves reach in corners",
+      "Suitable for targeted scrubbing",
+      "Reusable"
+    ],
+    "usage": [
+      "Apply a compatible cleaner to the area.",
+      "Scrub using controlled pressure.",
+      "Rinse the brush thoroughly after use."
+    ],
+    "sizes": [
+      "Standard"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-023",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 41,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 24,
+    "slug": "phool-jhadu",
+    "name": "Phool Jhadu",
+    "category": "Tools & Accessories",
+    "price": 120,
+    "image": "assets/images/products/phool-jhadu.webp",
+    "gallery": [
+      "assets/images/products/phool-jhadu.webp"
+    ],
+    "short_description": "Traditional soft broom available in two price variants for daily sweeping.",
+    "description": "Traditional soft broom available in two price variants for daily sweeping. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Lightweight",
+      "Everyday sweeping",
+      "Two variants"
+    ],
+    "benefits": [
+      "Suitable for indoor dust removal",
+      "Simple manual operation",
+      "Easy storage"
+    ],
+    "usage": [
+      "Sweep on dry floors.",
+      "Shake out dust after use.",
+      "Store in a dry area."
+    ],
+    "sizes": [
+      "₹120 Variant",
+      "₹170 Variant"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-TA-024",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Tools & Accessories",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.3,
+    "review_count": 42,
+    "stock": 100,
+    "featured": false,
+    "badge": "",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 25,
+    "slug": "cleaning-combo-5l",
+    "name": "Cleaning Combo – 5 L",
+    "category": "Combo Packs",
+    "price": 700,
+    "image": "assets/images/products/cleaning-combo-5l.webp",
+    "gallery": [
+      "assets/images/products/cleaning-combo-5l.webp"
+    ],
+    "short_description": "Value combo containing phenyl, floor cleaner, toilet cleaner and bathroom cleaner.",
+    "description": "Value combo containing phenyl, floor cleaner, toilet cleaner and bathroom cleaner. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Four cleaning products",
+      "5 L pack configuration",
+      "Value bundle"
+    ],
+    "benefits": [
+      "Covers major floor and washroom tasks",
+      "Simplifies bulk purchasing",
+      "Suitable for institutions and businesses"
+    ],
+    "usage": [
+      "Use each product according to its own label instructions.",
+      "Store products separately with caps closed.",
+      "Do not mix the individual products."
+    ],
+    "sizes": [
+      "5 L Combo"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CB-025",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Combo Packs",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 43,
+    "stock": 100,
+    "featured": true,
+    "badge": "Value Pack",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  },
+  {
+    "id": 26,
+    "slug": "hygiene-combo-5l",
+    "name": "Hygiene Combo – 5 L",
+    "category": "Combo Packs",
+    "price": 1500,
+    "image": "assets/images/products/hygiene-combo-5l.webp",
+    "gallery": [
+      "assets/images/products/hygiene-combo-5l.webp"
+    ],
+    "short_description": "Bulk hygiene combo containing glass cleaner, room freshener, body wash and hand wash.",
+    "description": "Bulk hygiene combo containing glass cleaner, room freshener, body wash and hand wash. Developed for practical everyday use across homes, offices, retail spaces and institutional environments.",
+    "features": [
+      "Four hygiene products",
+      "5 L pack configuration",
+      "Commercial refill bundle"
+    ],
+    "benefits": [
+      "Useful for offices and hospitality",
+      "Convenient bulk purchase",
+      "Supports multiple housekeeping needs"
+    ],
+    "usage": [
+      "Use each product only for its intended application.",
+      "Follow the individual pack instructions.",
+      "Store away from heat and direct sunlight."
+    ],
+    "sizes": [
+      "5 L Combo"
+    ],
+    "specifications": {
+      "Brand": "ShineOn",
+      "SKU": "SH-CB-026",
+      "Form": "Ready-to-use / as specified",
+      "Application": "Combo Packs",
+      "Country of Origin": "India",
+      "Support": "Call 9244610069"
+    },
+    "ingredients": "Formulation details and safety documentation are available on request.",
+    "rating": 4.6,
+    "review_count": 44,
+    "stock": 100,
+    "featured": true,
+    "badge": "Bulk Value",
+    "brochure": "assets/brochure/ShineOn-Brochure.pdf"
+  }
+]

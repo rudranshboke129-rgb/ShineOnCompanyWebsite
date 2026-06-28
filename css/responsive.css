@@ -1,0 +1,56 @@
+
+/* ShineOn responsive rules */
+@media (max-width:1199.98px){
+  .navbar .nav-link{padding:.7rem .55rem!important;font-size:.92rem}
+  .hero h1{font-size:clamp(3rem,6.5vw,5.5rem)}
+  .float-card.one{left:10px}.float-card.two{right:10px}
+}
+@media (max-width:991.98px){
+  .section{padding:70px 0}
+  .topbar .topbar-left{display:none}
+  .navbar-collapse{padding:1rem 0 1.2rem}
+  .navbar .nav-link::after{display:none}
+  .navbar .nav-link{border-bottom:1px solid var(--line)}
+  .mega-menu{width:100%;box-shadow:none;border:0;padding:.4rem}
+  .hero{min-height:auto}
+  .hero-content{padding:70px 0 25px}
+  .hero-visual{min-height:520px}
+  .hero-product{width:min(390px,75%)}
+  .float-card.one{left:8%;top:8%}.float-card.two{right:7%;bottom:10%}
+  .catalog-toolbar{position:static}
+  .summary-card{position:static}
+}
+@media (max-width:767.98px){
+  .section{padding:58px 0}
+  .section-title{letter-spacing:-.03em}
+  .hero h1{font-size:clamp(2.75rem,14vw,4.3rem)}
+  .hero-visual{min-height:455px}
+  .hero-product{width:72%;border-radius:26px}
+  .float-card{min-width:150px;padding:.75rem;font-size:.82rem}
+  .trust-row{gap:.8rem;display:grid}
+  .page-hero{padding:70px 0 55px}
+  .product-actions{opacity:1;transform:none}
+  .product-media{aspect-ratio:1/1}
+  .newsletter{margin-bottom:-110px}
+  .site-footer{padding-top:165px}
+  .cart-item{grid-template-columns:80px 1fr}
+  .cart-item img{width:80px;height:80px}
+  .cart-item .cart-price{grid-column:2}
+  .map-frame{height:330px}
+  .live-chat{display:none}
+}
+@media (max-width:575.98px){
+  .topbar{font-size:.76rem}
+  .brand-logo{width:50px;height:42px}.brand-word small{display:none}
+  .header-actions .desktop-only{display:none}
+  .hero-content{padding-top:55px}
+  .hero-visual{min-height:390px}
+  .hero-product{width:78%}
+  .float-card.one{left:2%;top:5%}.float-card.two{right:2%;bottom:5%}
+  .section-title{font-size:2rem}
+  .cta-panel{border-radius:22px}
+  .newsletter{padding:1.35rem}
+  .whatsapp-float{right:14px;bottom:14px;width:52px;height:52px}
+  .back-to-top{right:18px;bottom:78px}
+  .cookie-banner{left:10px;right:10px;bottom:10px}
+}

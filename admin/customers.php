@@ -1,0 +1,7 @@
+<?php
+declare(strict_types=1);
+require_once __DIR__ . '/../backend/helpers/functions.php';require_admin_page();
+$error='';try{$rows=db()->query('SELECT u.id,u.name,u.email,u.phone,u.status,u.created_at,COUNT(o.id) order_count,COALESCE(SUM(o.total),0) order_value FROM users u LEFT JOIN orders o ON o.user_id=u.id GROUP BY u.id ORDER BY u.created_at DESC')->fetchAll();}catch(Throwable $e){$error=$e->getMessage();$rows=[];}
+$pageTitle='Customer Management';$activePage='customers';include __DIR__.'/includes/header.php';
+?>
+<?php if($error):?><div class="alert alert-danger"><?=e($error)?></div><?php endif;?><div class="admin-card"><h2 class="h5 fw-bold">Registered customers</h2><div class="table-responsive"><table class="table align-middle"><thead><tr><th>Customer</th><th>Contact</th><th>Orders</th><th>Value</th><th>Status</th><th>Joined</th></tr></thead><tbody><?php foreach($rows as $r):?><tr><td><strong><?=e($r['name'])?></strong></td><td><?=e($r['email'])?><small class="d-block text-muted"><?=e($r['phone'])?></small></td><td><?=e($r['order_count'])?></td><td>₹<?=number_format((float)$r['order_value'],0)?></td><td><span class="status status-<?=e($r['status'])?>"><?=e($r['status'])?></span></td><td><?=e($r['created_at'])?></td></tr><?php endforeach;?><?php if(!$rows):?><tr><td colspan="6" class="text-center text-muted">No registered customers.</td></tr><?php endif;?></tbody></table></div></div><?php include __DIR__.'/includes/footer.php';?>
